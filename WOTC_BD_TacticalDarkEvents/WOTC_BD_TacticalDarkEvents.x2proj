@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Default" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Guid>333604ac-aad7-4a75-9f8a-64a0247eeaff</Guid>
+    <Name>WOTC_BD_TacticalDarkEvents</Name>
+    <Description>Description of My XCOM 2 Mod.</Description>
+    <SteamPublishID>0</SteamPublishID>
+    <AssemblyName>WOTC_BD_TacticalDarkEvents</AssemblyName>
+    <RootNamespace>WOTC_BD_TacticalDarkEvents</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="Config\" />
+    <Folder Include="Localization\" />
+    <Folder Include="Src\" />
+    <Folder Include="Src\WOTC_BD_TacticalDarkEvents\" />
+    <Folder Include="Src\WOTC_BD_TacticalDarkEvents\Classes\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ReadMe.txt" />
+    <Content Include="ModPreview.jpg" />
+    <Content Include="Config\XComEditor.ini" />
+    <Content Include="Config\XComEngine.ini" />
+    <Content Include="Config\XComGame.ini" />
+    <Content Include="Localization\XComGame.int" />
+    <Content Include="Src\WOTC_BD_TacticalDarkEvents\Classes\UIDarkEventsTactical.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_BD_TacticalDarkEvents\Classes\UIScreenListener_DarkEventsTactical.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_BD_TacticalDarkEvents\Classes\X2Ability_DarkEventsButton.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_BD_TacticalDarkEvents\Classes\X2Action_OpenDarkEventsScreen.uc">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Src\WOTC_BD_TacticalDarkEvents\Classes\X2DownloadableContentInfo_WOTC_BD_TacticalDarkEvents.uc">
+      <SubType>Content</SubType>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildLocalExtensionPath)\XCOM2.targets" />
+</Project>
